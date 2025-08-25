@@ -1,0 +1,6 @@
+{
+    "databaseUri": "postgresql://app_user:loginpassword@127.0.0.1:5432/tasksdb",
+    "sqlDir": "./sqls/queries",
+    "client": "pg",
+    "includeCrudTables": []
+}
